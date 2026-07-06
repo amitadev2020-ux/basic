@@ -7,4 +7,4 @@ if num > 1:
             break
         
     else:
-            print("XyZ")
+            print("Prime")
